@@ -14,13 +14,22 @@ irm https://raw.githubusercontent.com/Dywrench/MelodyTogether/434f5fa817aa460016
 
 El instalador comprueba el SHA-256 del EXE publicado en GitHub. Puedes repetir el comando con Together cerrado para actualizar la copia de `%LOCALAPPDATA%\MelodyTogether`. Si usas la versión portátil, actualízala desde **Buscar actualización** fuera de la sala. Mantén activas las protecciones de Windows.
 
-## Primera partida
+## Primera partida con la versión 0.7.8
 
-1. **Anfitrión** · Con el híbrido 0.5.6 instalado, selecciona el Joy-Con nativo y entra en Songs. En Together elige el número total de jugadores, crea la sala y envía la invitación en privado.
-2. **Invitados** · En cada PC elige Mobile Device en Melody. Pega la invitación en Together y pulsa Unirme. Escanea el QR de tu propia PC con el celular conectado a tu Wi-Fi. Pulsa Activar sensor y deja la página visible.
-3. **Todos** · Entren en Songs, pulsen Estoy listo y devuelvan el foco a Melody. El anfitrión resalta la canción dos segundos y pulsa Enter una vez. Esperen en la selección mientras aparecen los jugadores.
+1. Usen la misma versión en todas las PC. Escriban sus nombres y dejen marcada **Guardar nuevos amigos en esta PC** si quieren invitarse después sin copiar el código.
+2. El anfitrión elige **Joy-Con** o **Celular** en Together. Para Joy-Con, usa el híbrido 0.5.7 y entra en Songs. Para celular, elige Mobile Device en Melody. Selecciona el total de jugadores y pulsa **Crear sala**. Comparte el código MT6 en privado.
+3. Cada invitado elige Mobile Device en Melody y **Unirme** en Together. Pega el código MT6 y pulsa **Unirme a la sala**.
+4. Quienes usen celular deben dejar sin usar el código de seis dígitos del juego. Conecta tu celular al Wi-Fi de tu PC, escanea el QR de tu propia pantalla y pulsa **Activar sensor**. Deja la página visible. Cada jugador puede estar en una red distinta.
+5. Entren en Songs, pulsen **Estoy listo** una vez por sala y vuelvan a Melody. El anfitrión resalta una canción dos segundos y pulsa Enter una vez. Cada invitado elige bailarín y pulsa **Listo** en su celular. J1 inicia la cuenta atrás con F8 o con **Bailar** en su celular.
+6. Al terminar, dejen el podio visible diez segundos y vuelvan a Songs. Cada canción tiene su propia selección de bailarines.
 
-Usen la misma versión. La sincronización y el marcador de grupo están en prueba. Los puntos en directo son estimaciones y pueden faltar valoraciones breves. Consulten el podio del anfitrión para el resultado final.
+## Volver a jugar con amigos
+
+Abran Together en ambas PC. En **Amigos**, el anfitrión pulsa **Invitar** junto al nombre del contacto. La sala se crea con el mando y el tamaño seleccionados. El invitado tiene 90 segundos para aceptar. El QR del celular se renueva en cada sesión.
+
+Si ambos activan la opción, el anfitrión y cada invitado guardan el contacto al conectarse. Los invitados no se agregan entre ellos. La lista se guarda en el perfil de Windows. Usa **Amigos → Editar** para eliminar contactos. Si cambias de PC o la invitación no llega, comparte un código nuevo.
+
+La sincronización y el marcador de grupo están en prueba. Los puntos en directo son estimaciones y pueden faltar valoraciones breves. Consulten el podio del anfitrión para el resultado final.
 
 ## Privacidad
 
